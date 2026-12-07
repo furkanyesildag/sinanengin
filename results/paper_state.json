@@ -526,88 +526,88 @@
       }
     ],
     "last_price": {
-      "BTC/USDT": 47206.6,
-      "ETH/USDT": 1470.3,
-      "SOL/USDT": 61.39,
-      "HYPE/USDT": 61.683,
-      "ZEC/USDT": 797.33,
-      "XRP/USDT": 0.7763,
-      "WLD/USDT": 0.2072,
-      "DOGE/USDT": 0.04935,
-      "BNB/USDT": 459.59,
-      "ADA/USDT": 0.1291,
-      "UNI/USDT": 4.073,
-      "NEAR/USDT": 2.795,
-      "SUI/USDT": 0.5908,
-      "LINK/USDT": 7.629,
-      "XLM/USDT": 0.11918,
-      "ENA/USDT": 0.09112,
-      "AAVE/USDT": 86.33,
-      "AVAX/USDT": 5.732,
-      "LTC/USDT": 35.1,
-      "DOT/USDT": 0.5197,
-      "ONDO/USDT": 0.2316,
-      "FIL/USDT": 0.4153,
-      "TRX/USDT": 0.26406,
-      "DYDX/USDT": 0.0534,
-      "HBAR/USDT": 0.0498,
-      "INJ/USDT": 5.266,
-      "WIF/USDT": 0.1258,
-      "JUP/USDT": 0.2133,
-      "ARB/USDT": 0.10898,
-      "TIA/USDT": 0.2589,
-      "APT/USDT": 0.3648,
-      "OP/USDT": 0.0658,
-      "ICP/USDT": 1.647,
-      "RENDER/USDT": 1.067,
-      "MANA/USDT": 0.05155,
-      "ALGO/USDT": 0.12171,
-      "SEI/USDT": 0.03111,
-      "LDO/USDT": 0.2028,
-      "ORDI/USDT": 2.274,
-      "CRV/USDT": 0.128,
-      "S/USDT": 0.02624,
-      "ETC/USDT": 4.673,
-      "ATOM/USDT": 1.054,
-      "PYTH/USDT": 0.04192,
-      "CHZ/USDT": 0.007325,
+      "BTC/USDT": 47016.6,
+      "ETH/USDT": 1453.41,
+      "SOL/USDT": 61.0,
+      "HYPE/USDT": 59.494,
+      "ZEC/USDT": 777.64,
+      "XRP/USDT": 0.7872,
+      "WLD/USDT": 0.2042,
+      "DOGE/USDT": 0.04913,
+      "BNB/USDT": 449.81,
+      "ADA/USDT": 0.1296,
+      "UNI/USDT": 3.928,
+      "NEAR/USDT": 2.763,
+      "SUI/USDT": 0.5843,
+      "LINK/USDT": 7.474,
+      "XLM/USDT": 0.12252,
+      "ENA/USDT": 0.08944,
+      "AAVE/USDT": 84.22,
+      "AVAX/USDT": 5.634,
+      "LTC/USDT": 34.83,
+      "DOT/USDT": 0.5164,
+      "ONDO/USDT": 0.228,
+      "FIL/USDT": 0.4095,
+      "TRX/USDT": 0.26543,
+      "DYDX/USDT": 0.0527,
+      "HBAR/USDT": 0.04949,
+      "INJ/USDT": 5.232,
+      "WIF/USDT": 0.1238,
+      "JUP/USDT": 0.2059,
+      "ARB/USDT": 0.10435,
+      "TIA/USDT": 0.2519,
+      "APT/USDT": 0.3513,
+      "OP/USDT": 0.06417,
+      "ICP/USDT": 1.625,
+      "RENDER/USDT": 1.072,
+      "MANA/USDT": 0.05111,
+      "ALGO/USDT": 0.11214,
+      "SEI/USDT": 0.03071,
+      "LDO/USDT": 0.1994,
+      "ORDI/USDT": 2.245,
+      "CRV/USDT": 0.1287,
+      "S/USDT": 0.02595,
+      "ETC/USDT": 4.713,
+      "ATOM/USDT": 1.051,
+      "PYTH/USDT": 0.04123,
+      "CHZ/USDT": 0.00711,
       "TAIKO/USDT": 0.08061,
       "1000PEPE/USDT": 0.0044774,
-      "FET/USDT": 0.0928,
+      "FET/USDT": 0.0936,
       "1000SHIB/USDT": 0.004881,
       "1000BONK/USDT": 0.003073
     }
   },
   "engines": {
     "BTC/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 72892,
       "pendingShortBar": 75817,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ETH/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 73672,
       "pendingShortBar": 74608,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "SOL/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 73672,
       "pendingShortBar": 74500,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "HYPE/USDT": {
       "waitLB": false,
@@ -617,7 +617,7 @@
       "pendingLongBar": 4391,
       "pendingShortBar": 4136,
       "tradeState": 1,
-      "bar": 76183
+      "bar": 76410
     },
     "ZEC/USDT": {
       "waitLB": false,
@@ -627,27 +627,27 @@
       "pendingLongBar": 73672,
       "pendingShortBar": 74456,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "XRP/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 74167,
       "pendingShortBar": 73185,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "WLD/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 73672,
       "pendingShortBar": 72527,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "TAIKO/USDT": {
       "waitLB": false,
@@ -667,17 +667,17 @@
       "pendingLongBar": 2421,
       "pendingShortBar": -1,
       "tradeState": -1,
-      "bar": 76183
+      "bar": 76410
     },
     "BNB/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 74166,
+      "pendingLongBar": 76349,
       "pendingShortBar": 75683,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ADA/USDT": {
       "waitLB": false,
@@ -687,17 +687,17 @@
       "pendingLongBar": 73672,
       "pendingShortBar": 75866,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "UNI/USDT": {
       "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 73672,
+      "pendingLongBar": 76310,
       "pendingShortBar": 75780,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "1000PEPE/USDT": {
       "waitLB": true,
@@ -717,7 +717,7 @@
       "pendingLongBar": 75115,
       "pendingShortBar": 74105,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "SUI/USDT": {
       "waitLB": false,
@@ -727,17 +727,17 @@
       "pendingLongBar": 74166,
       "pendingShortBar": 73185,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "LINK/USDT": {
       "waitLB": false,
-      "waitUB": true,
+      "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 71841,
       "pendingShortBar": 74500,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "XLM/USDT": {
       "waitLB": true,
@@ -747,37 +747,37 @@
       "pendingLongBar": 73672,
       "pendingShortBar": 73185,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ENA/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 74287,
+      "pendingLongBar": 76354,
       "pendingShortBar": 75820,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "AAVE/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 74164,
+      "pendingLongBar": 76341,
       "pendingShortBar": 75683,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "AVAX/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 73500,
+      "pendingLongBar": 76349,
       "pendingShortBar": 74500,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "LTC/USDT": {
       "waitLB": true,
@@ -787,7 +787,7 @@
       "pendingLongBar": 73487,
       "pendingShortBar": 75870,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "DOT/USDT": {
       "waitLB": false,
@@ -797,17 +797,17 @@
       "pendingLongBar": 74167,
       "pendingShortBar": 74490,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ONDO/USDT": {
       "waitLB": false,
-      "waitUB": true,
+      "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 74167,
       "pendingShortBar": 73202,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "FIL/USDT": {
       "waitLB": false,
@@ -817,7 +817,7 @@
       "pendingLongBar": 74167,
       "pendingShortBar": 75869,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "TRX/USDT": {
       "waitLB": false,
@@ -827,7 +827,7 @@
       "pendingLongBar": 3176,
       "pendingShortBar": 3517,
       "tradeState": -1,
-      "bar": 76183
+      "bar": 76410
     },
     "DYDX/USDT": {
       "waitLB": false,
@@ -837,7 +837,7 @@
       "pendingLongBar": 74167,
       "pendingShortBar": 75817,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "FET/USDT": {
       "waitLB": false,
@@ -847,7 +847,7 @@
       "pendingLongBar": 47574,
       "pendingShortBar": 47877,
       "tradeState": 0,
-      "bar": 49590
+      "bar": 49817
     },
     "HBAR/USDT": {
       "waitLB": false,
@@ -857,17 +857,17 @@
       "pendingLongBar": 2289,
       "pendingShortBar": 4136,
       "tradeState": 1,
-      "bar": 76183
+      "bar": 76410
     },
     "INJ/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 74289,
       "pendingShortBar": 74116,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "1000SHIB/USDT": {
       "waitLB": false,
@@ -880,54 +880,54 @@
       "bar": 10400
     },
     "WIF/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 73487,
+      "pendingLongBar": 76390,
       "pendingShortBar": 75874,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "JUP/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 72940,
+      "pendingLongBar": 76355,
       "pendingShortBar": 75825,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ARB/USDT": {
       "waitLB": false,
-      "waitUB": false,
+      "waitUB": true,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 75115,
       "pendingShortBar": 75810,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "TIA/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 73673,
+      "pendingLongBar": 76311,
       "pendingShortBar": 73204,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "APT/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 73672,
+      "pendingLongBar": 76311,
       "pendingShortBar": 73185,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "OP/USDT": {
       "waitLB": false,
@@ -937,27 +937,27 @@
       "pendingLongBar": 75020,
       "pendingShortBar": 75810,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ICP/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 73672,
       "pendingShortBar": 75570,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "RENDER/USDT": {
       "waitLB": false,
-      "waitUB": true,
+      "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 71922,
       "pendingShortBar": 75813,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "1000BONK/USDT": {
       "waitLB": false,
@@ -970,54 +970,54 @@
       "bar": 10400
     },
     "MANA/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 73500,
       "pendingShortBar": 73185,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ALGO/USDT": {
       "waitLB": false,
-      "waitUB": false,
+      "waitUB": true,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 76114,
+      "pendingLongBar": 76354,
       "pendingShortBar": 73185,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "SEI/USDT": {
       "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 76121,
+      "pendingLongBar": 76357,
       "pendingShortBar": 75626,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "LDO/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 73672,
       "pendingShortBar": 75796,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ORDI/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 74167,
+      "pendingLongBar": 76357,
       "pendingShortBar": 72527,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "CRV/USDT": {
       "waitLB": false,
@@ -1025,19 +1025,19 @@
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 74296,
-      "pendingShortBar": 72527,
+      "pendingShortBar": 76297,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "S/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 71882,
       "pendingShortBar": 75570,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ETC/USDT": {
       "waitLB": true,
@@ -1047,27 +1047,27 @@
       "pendingLongBar": 73672,
       "pendingShortBar": 73205,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "ATOM/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
       "pendingLongBar": 73672,
       "pendingShortBar": 69490,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "PYTH/USDT": {
-      "waitLB": true,
+      "waitLB": false,
       "waitUB": false,
       "pendingLong": false,
       "pendingShort": false,
-      "pendingLongBar": 74289,
+      "pendingLongBar": 76357,
       "pendingShortBar": 73183,
       "tradeState": 0,
-      "bar": 76183
+      "bar": 76410
     },
     "CHZ/USDT": {
       "waitLB": false,
@@ -1077,60 +1077,60 @@
       "pendingLongBar": 1685,
       "pendingShortBar": 3574,
       "tradeState": -1,
-      "bar": 76183
+      "bar": 76410
     }
   },
   "last_processed": {
-    "BTC/USDT": "2026-12-07 04:06:00",
-    "ETH/USDT": "2026-12-07 04:06:00",
-    "SOL/USDT": "2026-12-07 04:06:00",
-    "HYPE/USDT": "2026-12-07 04:06:00",
-    "ZEC/USDT": "2026-12-07 04:06:00",
-    "XRP/USDT": "2026-12-07 04:06:00",
-    "WLD/USDT": "2026-12-07 04:06:00",
+    "BTC/USDT": "2026-12-07 15:27:00",
+    "ETH/USDT": "2026-12-07 15:27:00",
+    "SOL/USDT": "2026-12-07 15:27:00",
+    "HYPE/USDT": "2026-12-07 15:27:00",
+    "ZEC/USDT": "2026-12-07 15:27:00",
+    "XRP/USDT": "2026-12-07 15:27:00",
+    "WLD/USDT": "2026-12-07 15:27:00",
     "TAIKO/USDT": "2026-10-27 19:36:00",
-    "DOGE/USDT": "2026-12-07 04:06:00",
-    "BNB/USDT": "2026-12-07 04:06:00",
-    "ADA/USDT": "2026-12-07 04:06:00",
-    "UNI/USDT": "2026-12-07 04:06:00",
+    "DOGE/USDT": "2026-12-07 15:27:00",
+    "BNB/USDT": "2026-12-07 15:27:00",
+    "ADA/USDT": "2026-12-07 15:27:00",
+    "UNI/USDT": "2026-12-07 15:27:00",
     "1000PEPE/USDT": "2026-10-27 19:36:00",
-    "NEAR/USDT": "2026-12-07 04:06:00",
-    "SUI/USDT": "2026-12-07 04:06:00",
-    "LINK/USDT": "2026-12-07 04:06:00",
-    "XLM/USDT": "2026-12-07 04:06:00",
-    "ENA/USDT": "2026-12-07 04:06:00",
-    "AAVE/USDT": "2026-12-07 04:06:00",
-    "AVAX/USDT": "2026-12-07 04:06:00",
-    "LTC/USDT": "2026-12-07 04:06:00",
-    "DOT/USDT": "2026-12-07 04:06:00",
-    "ONDO/USDT": "2026-12-07 04:06:00",
-    "FIL/USDT": "2026-12-07 04:06:00",
-    "TRX/USDT": "2026-12-07 04:06:00",
-    "DYDX/USDT": "2026-12-07 04:06:00",
-    "FET/USDT": "2026-12-07 04:06:00",
-    "HBAR/USDT": "2026-12-07 04:06:00",
-    "INJ/USDT": "2026-12-07 04:06:00",
+    "NEAR/USDT": "2026-12-07 15:27:00",
+    "SUI/USDT": "2026-12-07 15:27:00",
+    "LINK/USDT": "2026-12-07 15:27:00",
+    "XLM/USDT": "2026-12-07 15:27:00",
+    "ENA/USDT": "2026-12-07 15:27:00",
+    "AAVE/USDT": "2026-12-07 15:27:00",
+    "AVAX/USDT": "2026-12-07 15:27:00",
+    "LTC/USDT": "2026-12-07 15:27:00",
+    "DOT/USDT": "2026-12-07 15:27:00",
+    "ONDO/USDT": "2026-12-07 15:27:00",
+    "FIL/USDT": "2026-12-07 15:27:00",
+    "TRX/USDT": "2026-12-07 15:27:00",
+    "DYDX/USDT": "2026-12-07 15:27:00",
+    "FET/USDT": "2026-12-07 15:27:00",
+    "HBAR/USDT": "2026-12-07 15:27:00",
+    "INJ/USDT": "2026-12-07 15:27:00",
     "1000SHIB/USDT": "2026-10-27 19:36:00",
-    "WIF/USDT": "2026-12-07 04:06:00",
-    "JUP/USDT": "2026-12-07 04:06:00",
-    "ARB/USDT": "2026-12-07 04:06:00",
-    "TIA/USDT": "2026-12-07 04:06:00",
-    "APT/USDT": "2026-12-07 04:06:00",
-    "OP/USDT": "2026-12-07 04:06:00",
-    "ICP/USDT": "2026-12-07 04:06:00",
-    "RENDER/USDT": "2026-12-07 04:06:00",
+    "WIF/USDT": "2026-12-07 15:27:00",
+    "JUP/USDT": "2026-12-07 15:27:00",
+    "ARB/USDT": "2026-12-07 15:27:00",
+    "TIA/USDT": "2026-12-07 15:27:00",
+    "APT/USDT": "2026-12-07 15:27:00",
+    "OP/USDT": "2026-12-07 15:27:00",
+    "ICP/USDT": "2026-12-07 15:27:00",
+    "RENDER/USDT": "2026-12-07 15:27:00",
     "1000BONK/USDT": "2026-10-27 19:36:00",
-    "MANA/USDT": "2026-12-07 04:06:00",
-    "ALGO/USDT": "2026-12-07 04:06:00",
-    "SEI/USDT": "2026-12-07 04:06:00",
-    "LDO/USDT": "2026-12-07 04:06:00",
-    "ORDI/USDT": "2026-12-07 04:06:00",
-    "CRV/USDT": "2026-12-07 04:06:00",
-    "S/USDT": "2026-12-07 04:06:00",
-    "ETC/USDT": "2026-12-07 04:06:00",
-    "ATOM/USDT": "2026-12-07 04:06:00",
-    "PYTH/USDT": "2026-12-07 04:06:00",
-    "CHZ/USDT": "2026-12-07 04:06:00"
+    "MANA/USDT": "2026-12-07 15:27:00",
+    "ALGO/USDT": "2026-12-07 15:27:00",
+    "SEI/USDT": "2026-12-07 15:27:00",
+    "LDO/USDT": "2026-12-07 15:27:00",
+    "ORDI/USDT": "2026-12-07 15:27:00",
+    "CRV/USDT": "2026-12-07 15:27:00",
+    "S/USDT": "2026-12-07 15:27:00",
+    "ETC/USDT": "2026-12-07 15:27:00",
+    "ATOM/USDT": "2026-12-07 15:27:00",
+    "PYTH/USDT": "2026-12-07 15:27:00",
+    "CHZ/USDT": "2026-12-07 15:27:00"
   },
   "day": "2026-12-07",
   "day_start_equity": 995.6188859194826,
