@@ -12587,3 +12587,11 @@
 [2026-12-19 22:13:40Z] ATLA 1000BONK/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (1000BONK/USDT): bybit GET https://api.bybit.com/v5/market/instruments
 [2026-12-19 22:13:51Z]   (4/50 sembol bu tikte atlandi)
 [2026-12-19 22:13:51Z] TIK: equity=995.62 mtm=995.62 acik=0 islem=40 halted=True
+[2026-12-20 01:06:38Z] Durum yuklendi: equity=995.62 halted=True
+[2026-12-20 01:06:47Z] ATLA TAIKO/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (TAIKO/USDT): bybit GET https://api.bybit.com/v5/market/instruments-in
+[2026-12-20 01:06:51Z] ATLA 1000PEPE/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (1000PEPE/USDT): bybit GET https://api.bybit.com/v5/market/instruments
+[2026-12-20 01:07:07Z] ATLA 1000SHIB/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (1000SHIB/USDT): bybit GET https://api.bybit.com/v5/market/instruments
+[2026-12-20 01:07:15Z] ATLA 1000BONK/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (1000BONK/USDT): bybit GET https://api.bybit.com/v5/market/instruments
+[2026-12-20 01:07:26Z]   (4/50 sembol bu tikte atlandi)
+[2026-12-20 01:07:26Z] Yeni gun 2026-12-20: gun basi equity=995.62
+[2026-12-20 01:07:26Z] TIK: equity=995.62 mtm=995.62 acik=0 islem=40 halted=True
