@@ -12616,3 +12616,10 @@
 [2026-12-20 17:31:10Z] ATLA 1000BONK/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (1000BONK/USDT): bybit GET https://api.bybit.com/v5/market/instruments
 [2026-12-20 17:31:22Z]   (4/50 sembol bu tikte atlandi)
 [2026-12-20 17:31:22Z] TIK: equity=995.62 mtm=995.62 acik=0 islem=40 halted=True
+[2026-12-20 20:42:37Z] Durum yuklendi: equity=995.62 halted=True
+[2026-12-20 20:42:45Z] ATLA TAIKO/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (TAIKO/USDT): bybit GET https://api.bybit.com/v5/market/instruments-in
+[2026-12-20 20:42:48Z] ATLA 1000PEPE/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (1000PEPE/USDT): bybit GET https://api.bybit.com/v5/market/instruments
+[2026-12-20 20:43:00Z] ATLA 1000SHIB/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (1000SHIB/USDT): bybit GET https://api.bybit.com/v5/market/instruments
+[2026-12-20 20:43:06Z] ATLA 1000BONK/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (1000BONK/USDT): bybit GET https://api.bybit.com/v5/market/instruments
+[2026-12-20 20:43:16Z]   (4/50 sembol bu tikte atlandi)
+[2026-12-20 20:43:16Z] TIK: equity=995.62 mtm=995.62 acik=0 islem=40 halted=True
