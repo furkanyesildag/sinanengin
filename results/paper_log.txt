@@ -12763,3 +12763,6 @@
 [2026-12-25 20:54:43Z] ATLA 1000BONK/USDT: veri/isleme hatasi: Tum veri kaynaklari basarisiz (1000BONK/USDT): bybit GET https://api.bybit.com/v5/market/instruments
 [2026-12-25 20:54:51Z]   (4/50 sembol bu tikte atlandi)
 [2026-12-25 20:54:51Z] TIK: equity=995.62 mtm=995.62 acik=0 islem=40 halted=True
+[2026-12-26 00:58:55Z] Durum yuklendi: equity=995.62 halted=True
+[2026-12-26 00:59:25Z] Yeni gun 2026-12-26: gun basi equity=995.62
+[2026-12-26 00:59:25Z] TIK: equity=995.62 mtm=995.62 acik=0 islem=40 halted=True
